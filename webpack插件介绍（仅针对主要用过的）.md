@@ -11,3 +11,7 @@ Note: Don’t use it in watch mode. Only for production builds.
 >2.> `**OccurrenceOrderPlugin**`
 
 用法：`new webpack.optimize.OccurrenceOrderPlugin(preferEntry)`
+
+作用：Assign the module and chunk ids by occurrence count. Ids that are used often get lower (shorter) ids. This make ids predictable, reduces to total file size and is recommended.
+
+preferEntry (boolean) give entry chunks higher priority. This make entry chunks smaller but increases the overall size. (recommended)
