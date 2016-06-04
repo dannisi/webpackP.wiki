@@ -1,4 +1,4 @@
->1.DedupePlugin
+>1.> `DedupePlugin`
    
 用法：
     `new webpack.optimize.DedupePlugin()`
