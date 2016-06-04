@@ -2,4 +2,4 @@
    
 用法：
    new webpack.optimize.DedupePlugin()
-   作用：
+作用：
